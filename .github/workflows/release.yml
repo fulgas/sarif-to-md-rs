@@ -107,7 +107,7 @@ jobs:
 
       - name: Install cross
         if: matrix.use_cross
-        uses: taiki-e/install-action@4a14bc403a2760cad9ad5ee5b718657767623853 # cross
+        uses: taiki-e/install-action@842b69b1173e2793b09a738328216224b3d3129b # cross
 
       - name: Install target
         run: rustup target add ${{ matrix.target }}
@@ -179,7 +179,7 @@ jobs:
           private-key: ${{ secrets.APP_PRIVATE_KEY }}
 
       - name: Publish release with binaries
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           token: ${{ steps.app_token.outputs.token }}
           tag_name: v${{ needs.release.outputs.new_release_version }}
