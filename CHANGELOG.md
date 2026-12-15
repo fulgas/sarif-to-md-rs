@@ -1,3 +1,16 @@
+## [1.6.3](https://github.com/fulgas/sarif-to-md-rs/compare/v1.6.2...v1.6.3) (2026-12-15)
+
+### Bug Fixes
+
+* **deps:** bump serde_json to 1.0.157 for RUSTSEC-2026-0649/0650/0659 ([#140](https://github.com/fulgas/sarif-to-md-rs/issues/140)) ([a093aeb](https://github.com/fulgas/sarif-to-md-rs/commit/a093aeb21d29cf71ee284c43a9cc1ce14b578aa8))
+
+### Miscellaneous
+
+* **deps:** update github actions ([#136](https://github.com/fulgas/sarif-to-md-rs/issues/136)) ([f586821](https://github.com/fulgas/sarif-to-md-rs/commit/f5868216f46a8075d1fa5f1969faa1dcc3d0bfd2))
+* **deps:** update github actions ([#138](https://github.com/fulgas/sarif-to-md-rs/issues/138)) ([67947c1](https://github.com/fulgas/sarif-to-md-rs/commit/67947c1507d7fed40c5e13520b0ff6954b01f956))
+* **deps:** update rust crate clap to v4.6.10 ([d940bd3](https://github.com/fulgas/sarif-to-md-rs/commit/d940bd31872ecd764862b3fc0f23bdf56fe71f91))
+* **deps:** update rust crate rstest to v0.29.1 ([#139](https://github.com/fulgas/sarif-to-md-rs/issues/139)) ([924d822](https://github.com/fulgas/sarif-to-md-rs/commit/924d82233525b0c1cd4e62436729d8bbd1764532))
+
 ## [1.6.2](https://github.com/fulgas/sarif-to-md-rs/compare/v1.6.1...v1.6.2) (2026-11-25)
 
 ### Code Refactoring
