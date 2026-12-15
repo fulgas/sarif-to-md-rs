@@ -29,7 +29,7 @@ jiff = { version = "1.0.3", default-features = false, features = ["std"] }
 
 [dev-dependencies]
 tempfile = "=3.27.0"
-rstest = "=0.29.0"
+rstest = "=0.29.1"
 anyhow = "=1.0.105"
 rustup-toolchain = "=0.1.10"
 rustdoc-json = "=0.9.10"
